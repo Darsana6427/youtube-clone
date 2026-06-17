@@ -1,0 +1,262 @@
+body{
+    margin:0;
+    font-family: Arial,sans-serif;
+    background: white;
+ } 
+ .navigation{ 
+    height:60px; 
+    background-color:white; 
+    display:flex;
+    align-items: center;
+    padding:0 20px;
+    }
+.logo{ 
+    flex:1;
+    display:flex;
+    /* justify-content: flex-start; */
+    align-items:center; 
+    /* font-size:30px; 
+    font-weight: bold;  */
+    }
+.logo img{
+    width:100px; 
+    height:auto;
+     }
+.menu{ 
+    font-size:32px; 
+    margin-right:15px; 
+    cursor: pointer;
+    } 
+.search{
+    flex:2;
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    }
+    
+.search input{
+    width:700px;
+    height:40px;
+    border:1px solid #d3d3d3;
+    border-radius: 30px;
+    padding-left: 15px;
+    padding-right:50px;
+    box-sizing: border-box;
+    outline:none;
+} 
+.search .icon{
+    position: absolute;
+    right: 90px;
+    border-left:1px solid #ccc;
+    padding-left:12px;
+    height:30px;
+    display:flex;
+    align-items:center;
+    cursor:pointer;
+} 
+
+.mic{
+    margin-left:20px;
+    background-color:#f2f2f2;
+    border-radius:50%;
+    padding:8px;
+    cursor:pointer;
+}
+.right{
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:20px;
+}
+.create{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    background-color:#f2f2f2;
+    padding:8px 15px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.create button{
+    border:none;
+    background:none;
+    font-size:15px;
+    cursor:pointer;
+}
+
+.create span{
+    font-size:20px;
+}
+.categories{
+    margin-left:80px; 
+    padding:10px;
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    white-space:nowrap;
+    scrollbar-width:none;
+}
+.category-wrapper{
+    position:relative;
+    border-top: 1px solid #eee;
+}
+
+.arrow{
+    position:absolute;
+    right:10px;
+    top:10px;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background-color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+.categories::-webkit-scrollbar{
+    display:none;
+}
+
+.categories button{
+    border:none;
+    padding:8px 12px;
+    border-radius:20px;
+    background-color:#f2f2f2;
+    cursor:pointer;
+}
+.container{
+    display: flex;
+}
+.categories button:hover{
+    background-color:black;
+    color:white;
+}
+.sidebar{
+    width:80px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    padding-top:20px;
+}
+
+.side-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    cursor:pointer;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.side-item p{
+    margin-top:5px;
+    font-size:12px;
+}
+.main-content{
+    flex: 1;
+    padding: 20px;
+    margin-top: 0;
+}
+.img-grid{
+    display:grid;
+     grid-template-columns:repeat(4,1fr);
+    gap:20px;
+
+}
+
+.img-card{
+    cursor:pointer;
+    overflow: hidden;
+}
+.img-card img{
+    width: 100%;
+    height:180px;
+    border: none;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+.img-card h4{
+    margin:10px 0 5px;
+    font-size:16px;
+}
+
+.img-card p{
+    margin: 0;
+    font-size:14px;
+    color:gray;
+}
+/* .aside-bar{
+    width: 240px;
+    background-color: #ffffff;
+    padding: 12px;
+    font-family: Arial;
+}
+.group{
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0;
+}
+.group h3{
+     font-size: 16px;
+     font-weight: 500;
+     margin-bottom: 8px;
+     color: #0f0f0f;
+}
+.group a{
+    text-decoration: none;
+    color: #0f0f0f;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 10px;
+    display: block;
+
+}
+.group a:hover{
+    background-color: #f2f2f2;
+}
+hr{
+    border:none;
+    border-top: 1px solid #e5e5e5;
+    margin: 6px 0;
+}
+#menu-toggle{
+    display: none;
+}
+
+.aside-bar{
+    width: 240px;
+    background: white;
+    overflow-y: auto;
+    transition: 0.3s;
+}
+
+#menu-toggle:checked ~ .container .aside-bar{
+    width: 0;
+    padding: 0;
+    overflow: hidden;
+}
+#menu-toggle{
+    display: none;
+}
+
+
+.aside-bar{
+    position: fixed;
+    top: 70px;
+    left: -250px;
+    width: 230px;
+    height: 100vh;
+    background: white;
+    transition: 0.3s;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+ */
